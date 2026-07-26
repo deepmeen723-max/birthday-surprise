@@ -15,8 +15,8 @@ button{padding:12px 22px;margin:10px;border:none;border-radius:30px;font-size:18
 <div id=s1 class="screen show"><h1>Hyyy Goo Khana ❤️ 😊</h1><button onclick="go('s2')">Click Here ❤️</button></div>
 <div id=s2 class="screen"><h2>Do you know whose birthday it is today?</h2>
 <button onclick="wrong()">😎 Mine</button><button onclick="go('s3')">🥳 Yours</button><p id=w></p></div>
-<div id=s3 class="screen"><h2>Ready for your Birthday Surprise?</h2><div id=gift onclick="openGift()">🎁</div><p>Click the gift!</p></div>
-<div id=s4 class="screen"><h1>🎂 Happy Birthday Goo Khana ❤️! 🎂</h1><div id=msg></div><button onclick="go('s5')">Continue ➜</button></div>
+<div id=s3 class="screen"><h2>Ready for your Birthday Surprise bhullra?</h2><div id=gift onclick="openGift()">🎁</div><p>Click the gift!</p></div>
+<div id=s4 class="screen"><h1>🎂 Happy Birthday Goo Khanea ❤️! 🎂</h1><div id=msg></div><button onclick="go('s5')">Continue ➜</button></div>
 <div id=s5 class="screen"><h2>Rate our friendship ⭐</h2><div class=stars>
 <span onclick="rate(1)">⭐</span><span onclick="rate(2)">⭐</span><span onclick="rate(3)">⭐</span><span onclick="rate(4)">⭐</span><span onclick="rate(5)">⭐</span></div><p id=r></p><button onclick="go('s6')">Choose Gifts 🎁</button></div>
 <div id=s6 class="screen"><h2>Choose Your Gift 🎁</h2>
@@ -27,10 +27,11 @@ function go(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remo
 function wrong(){w.textContent="😂 Wrong Answer! Try Again."}
 function openGift(){go('s4');let t=`Happy Birthday Goo Khana ❤️! 🎉
 
-I'm really grateful to have you as my best friend.
+I'm really grateful to have you as my Goo Khana best friend.
 Thank you for always being there.
 May this year bring you happiness, success, laughter and unforgettable memories.
 Keep smiling and never stop being the amazing person you are.
+Always eat ur favourite dishhh #gooo 
 
 With lots of good wishes,
 — Lavu ❤️`;let i=0;msg.textContent="";let iv=setInterval(()=>{msg.textContent+=t[i++]||"";if(i>t.length)clearInterval(iv);},35);}
